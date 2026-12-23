@@ -1,0 +1,49 @@
+# ===== 基础信息（示例数据，部署时替换为你自己的信息）=====
+title: 示例博客
+subtitle: 在这里写下你的副标题。
+description: 一个用于演示搭建流程的示例博客。
+url: "https://your-domain.com"
+baseurl: ""
+lang: zh-CN
+timezone: Asia/Shanghai
+
+# ===== 社交链接（页脚展示，label 为显示文字）=====
+social:
+  name: yourname
+  email: you@example.com
+  links:
+    - label: GitHub
+      url: https://github.com/yourname
+    - label: 个人网站
+      url: https://your-domain.com
+
+# ===== 栏目（首页/归档页三栏，文章按 tags 中含栏目标签即归入对应栏目）=====
+sections:
+  - name: 工作思考
+    desc: 工作的方法论与工具，譬如AI
+    tag: 工作思考
+  - name: 生活随笔
+    desc: 考证、读书和一些不务正业的爱好
+    tag: 生活随笔
+  - name: 技术实践
+    desc: 记录搭建与踩坑过程
+    tag: 技术实践
+
+# ===== 导航页集合（顶部导航：关于 / 归档）=====
+collections:
+  tabs:
+    output: true
+
+defaults:
+  - scope:
+      path: ""
+      type: "tabs"
+    values:
+      layout: "page"
+  - scope:
+      type: "posts"
+    values:
+      layout: "post"
+      permalink: /:year/:month/:day/:title.html
+
+# ===== 文章永久链接说明：仅对 posts 生效，不影响 tabs 页面 =====

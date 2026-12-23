@@ -1,0 +1,35 @@
+---
+layout: default
+---
+
+<section class="hero">
+  <p class="hero-eyebrow">PERSONAL BLOG</p>
+  <h1 class="hero-title">{{ site.title }}</h1>
+  <p class="hero-subtitle">{{ site.subtitle }}</p>
+  <p class="hero-desc">{{ site.description }}</p>
+</section>
+
+<section class="sections">
+  <div class="sections-grid">
+    {% for section in site.sections %}
+      {% assign section_posts = site.posts | where: "tags", section.tag | sort: "date" | reverse %}
+      <div class="section-col">
+        <h2 class="section-title">{{ section.name }}</h2>
+        <p class="section-desc">{{ section.desc }}</p>
+        {% if section_posts.size > 0 %}
+          <ul class="section-posts">
+            {% for post in section_posts %}
+              {% if forloop.index > 5 %}{% break %}{% endif %}
+              <li class="section-post-item">
+                <time class="section-post-date" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y-%m-%d" }}</time>
+                <a class="section-post-link" href="{{ post.url }}">{{ post.title }}</a>
+              </li>
+            {% endfor %}
+          </ul>
+        {% else %}
+          <p class="empty-hint">该栏目暂无文章。</p>
+        {% endif %}
+      </div>
+    {% endfor %}
+  </div>
+</section>
