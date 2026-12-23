@@ -66,3 +66,27 @@ tags:
 ## 文章标签与栏目
 
 文章按 `tags` 自动归入首页三栏栏目：**工作思考**、**生活随笔**、**技术实践**，标签与栏目名一致即可自动归档。
+
+## 特别鸣谢（Acknowledgments）
+
+感谢以下项目与工具（图标均取自官方站点 / CDN）：
+
+[![JetBrains](assets/thanks/jetbrains.png)  
+**JetBrains**](https://www.jetbrains.com/)  
+开发工具 [![us.kg](assets/thanks/uskg.png)  
+**us.kg**](https://nic.us.kg/)  
+域名注册 [![Cloudflare](assets/thanks/cloudflare.png)  
+**Cloudflare**](https://www.cloudflare.com/)  
+DNS 与 CDN [![GitHub](assets/thanks/github.png)  
+**GitHub**](https://github.com/)  
+源码与部署 [![WorkBuddy](assets/thanks/workbuddy.png)  
+**WorkBuddy**](https://www.workbuddy.cn/)  
+AI 辅助搭建
+
+| 项目 / 服务 | 贡献 | 说明 |
+|---|---|---|
+| [JetBrains](https://www.jetbrains.com/) | 开发工具 | WebStorm 等编辑器，用于 Markdown 写作与站点维护 |
+| [us.kg](https://nic.us.kg/)（DigitalPlat） | 域名注册 | 提供 `.us.kg` 域名，博客主域名与子域名均由此而来 |
+| [Cloudflare](https://www.cloudflare.com/) | DNS 解析、SSL、CDN、安全防护 | 免费套餐，无需自建解析与安全设施 |
+| [GitHub](https://github.com/) | 源码存储、Pages 托管、Actions 构建 | 仓库即版本备份，推送即发布 |
+| [WorkBuddy](https://www.workbuddy.cn/) | AI 辅助搭建与内容整理 | 站点改造、页面截图与博文整理 |
