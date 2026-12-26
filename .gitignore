@@ -1,0 +1,13 @@
+# Jekyll 构建产物
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+
+# Bundler
+vendor/
+.bundle/
+
+# 操作系统
+.DS_Store
+Thumbs.db
